@@ -1,28 +1,36 @@
+
 # 👨‍💻 Joshwa Baskar | Personal Portfolio
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=25\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=700\&lines=Hi%2C+I)'m+Joshwa+Baskar+%F0%9F%91%8B;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Ideas+Into+Intelligent+Solutions" alt="Typing SVG" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Joshwa+Baskar+%F0%9F%91%8B;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Ideas+Into+Intelligent+Solutions" alt="Typing SVG" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/](https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🚀\_VIEW_LIVE_PORTFOLIO-Visit_Website-00C7B7?style=for-the-badge](https://img.shields.io/badge/🚀_VIEW_LIVE_PORTFOLIO-Visit_Website-00C7B7?style=for-the-badge)" alt="Live Portfolio"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/">
+    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-LIVE_WEBSITE-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio"/>
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Developer-Full_Stack-blue?style=flat-square](https://img.shields.io/badge/Developer-Full_Stack-blue?style=flat-square)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Specialization-AI\_%26_ML-purple?style=flat-square](https://img.shields.io/badge/Specialization-AI_%26_ML-purple?style=flat-square)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Deployment-Vercel-black?style=flat-square&logo=vercel](https://img.shields.io/badge/Deployment-Vercel-black?style=flat-square\&logo=vercel)"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Developer-Full_Stack-blue?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Specialization-AI_%26_ML-purple?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Deployment-Vercel-black?style=flat-square&logo=vercel"/>
+  <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-success?style=flat-square"/>
+</p>
 
 ---
 
-## 🌐 Live Demo
+## 🌐 Live Portfolio
 
-### 🔗 [Visit My Portfolio – Joshwa Baskar](https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/)
+<p align="center">
+  <a href="https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/">
+    <img src="https://img.shields.io/badge/🚀_EXPLORE_MY_PORTFOLIO-Click_Here-0A66C2?style=for-the-badge" alt="Explore Portfolio"/>
+  </a>
+</p>
 
-Explore my professional profile, technical skills, projects, education, experience and achievements through my personal developer portfolio.
+**Live Website:** https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/
+
+Explore my professional profile, technical expertise, projects, education, internship experience and achievements.
 
 ---
 
@@ -30,74 +38,159 @@ Explore my professional profile, technical skills, projects, education, experien
 
 I'm **Joshwa Baskar**, a final-year B.E. Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
 
-I'm passionate about software development, full-stack engineering and building intelligent applications that solve real-world problems.
+I'm passionate about software engineering, full-stack development and building intelligent applications that solve real-world problems.
 
 - 🎓 Final-Year CSE (AI & ML) Student
 - 💻 Full Stack Development Enthusiast
 - 🤖 AI & Machine Learning Enthusiast
-- 🚀 Interested in building scalable software solutions
+- 🚀 Interested in scalable software engineering
 - 🌱 Continuously learning emerging technologies
+- 🎯 Aspiring Software Developer / AI Engineer
+
+---
 
 ## ✨ Portfolio Features
 
 - Modern and professional developer introduction.
+- Clean and attractive user interface.
 - Technical skills and technology showcase.
-- Featured software and AI/ML projects.
+- Featured software development and AI/ML projects.
 - Education and internship details.
-- Professional achievements and certifications.
-- Contact and social profile links.
+- Certifications and achievements.
+- Professional contact and social links.
 - Responsive portfolio experience.
+- Live deployment using Vercel.
+
+---
 
 ## 🛠️ Technical Skills
 
-**Languages:** Python, Java, C, JavaScript, TypeScript, SQL
+### Programming Languages
 
-**Frontend:** HTML5, CSS3, Bootstrap, React.js
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts" />
+</p>
 
-**Backend:** Spring Boot, FastAPI, Flask, REST APIs
+### Frontend Development
 
-**Databases:** MySQL, MongoDB, SQLite
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
+</p>
 
-**AI & ML:** TensorFlow, Scikit-learn, Pandas, NumPy, Generative AI
+### Backend Development
 
-**Tools:** Git, GitHub, Docker, VS Code, IntelliJ IDEA, Vercel
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,fastapi,flask" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
+</p>
+
+### AI & Machine Learning
+
+- TensorFlow
+- Scikit-learn
+- Pandas
+- NumPy
+- Generative AI
+- Google Gemini API
+
+### Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea,vercel" />
+</p>
+
+---
 
 ## 🚀 Featured Projects
 
-### 1. HireSense AI – AI-Powered Resume Screening
+### 1. HireSense AI – Intelligent Resume Screening
 
-An intelligent recruitment platform that automates resume analysis, ATS scoring and candidate-job matching using AI.
+An AI-powered recruitment platform designed to automate resume screening, candidate evaluation and job-description matching.
 
-**Tech Stack:** React, FastAPI, Python, MongoDB, ChromaDB, Google Gemini API, JWT, Docker.
+**Key Features**
+- Automated resume parsing and information extraction.
+- AI-powered ATS scoring.
+- Semantic job-description matching.
+- Candidate ranking and recruiter dashboard.
+- Resume analytics and candidate evaluation.
+
+**Technology Stack:**
+
+`React` `FastAPI` `Python` `MongoDB` `ChromaDB` `Google Gemini API` `JWT` `Docker`
+
+---
 
 ### 2. Meridian PeopleFlow – Employee Management System
 
-A full-stack workforce management application featuring secure authentication, role-based access and employee administration.
+A full-stack employee management platform designed to simplify workforce administration and organizational operations.
 
-**Tech Stack:** React, Java, Spring Boot, MySQL, JWT, Swagger, Docker, Nginx.
+**Key Features**
+- Secure JWT authentication.
+- Role-based access control.
+- Employee and department management.
+- Attendance and leave management.
+- Payroll management.
+- REST API integration.
+- Database management and API documentation.
 
-🔗 [**View Live Project**](https://meridian-peopleflow.ai.studio/)
+**Technology Stack:**
 
-💻 [**View Source Code**](https://github.com/JoshwaBaskar/ems-meridian-hr)
+`React` `Java` `Spring Boot` `MySQL` `JWT` `Swagger` `Docker` `Nginx`
+
+<p>
+  <a href="https://meridian-peopleflow.ai.studio/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Project-00C7B7?style=for-the-badge" alt="Live Project"/>
+  </a>
+  <a href="https://github.com/JoshwaBaskar/ems-meridian-hr">
+    <img src="https://img.shields.io/badge/GITHUB-Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code"/>
+  </a>
+</p>
+
+---
 
 ## 🎓 Education
 
-**B.E. Computer Science and Engineering (AI & ML)**
-VSB Engineering College, Karur
-CGPA: 7.5
+**Bachelor of Engineering**
+
+Computer Science and Engineering (Artificial Intelligence & Machine Learning)
+
+**Institution:** VSB Engineering College, Karur
+
+**CGPA:** 7.5
+
+---
 
 ## 💼 Internship & Certifications
 
-- Web and Application Development – NSIC
+- Web and Application Development Internship – NSIC
 - Android Application Development – NSIC
 - Machine Learning – Plasmid
 - Prompt Engineering
 - Deep Learning
 - Arduino Robotics and Ultrasonic Radar Workshop
 
+---
+
 ## 🌍 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/JoshwaBaskar](https://github.com/JoshwaBaskar)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/](https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge\&logo=vercel\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/JoshwaBaskar">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
+---
 
 ## 🎯 Career Objective
 
@@ -105,12 +198,12 @@ To contribute to innovative engineering teams by developing scalable application
 
 ---
 
-\<p align="center">
-&#x20; \<b>💡 Building Ideas Into Intelligent Solutions.\</b>
-&#x20; \<br/>
-&#x20; \<i>Learn • Build • Innovate • Grow\</i>
-&#x20; \<br/>\<br/>
-&#x20; ⭐ Thanks for visiting my portfolio repository!
-&#x20; \<br/>
-&#x20; \<b>© Joshwa Baskar\</b>
-\</p>
+<p align="center">
+  <b>💡 Building Ideas Into Intelligent Solutions.</b>
+  <br/>
+  <i>Learn • Build • Innovate • Grow</i>
+  <br/><br/>
+  ⭐ Thank you for visiting my portfolio repository!
+  <br/>
+  <b>© 2026 Joshwa Baskar</b>
+</p>
