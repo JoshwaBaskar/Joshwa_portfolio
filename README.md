@@ -1,60 +1,116 @@
-# Joshwa B — Portfolio
+# 👨‍💻 Joshwa Baskar | Personal Portfolio
 
-Personal portfolio site for Joshwa B, built with Next.js, TypeScript, Tailwind CSS, Framer Motion, and Supabase.
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=25\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=700\&lines=Hi%2C+I)'m+Joshwa+Baskar+%F0%9F%91%8B;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Ideas+Into+Intelligent+Solutions" alt="Typing SVG" />
+\</p>
 
-## Tech Stack
+\<p align="center">
+&#x20; \<a href="[https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/](https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/🚀\_VIEW_LIVE_PORTFOLIO-Visit_Website-00C7B7?style=for-the-badge](https://img.shields.io/badge/🚀_VIEW_LIVE_PORTFOLIO-Visit_Website-00C7B7?style=for-the-badge)" alt="Live Portfolio"/>
+&#x20; \</a>
+\</p>
 
-- **Framework:** Next.js 16 (App Router, Turbopack)
-- **Language:** TypeScript
-- **Styling:** Tailwind CSS
-- **Animation:** Framer Motion, GSAP, Three.js (`@react-three/fiber`)
-- **Backend:** Supabase (Postgres + Auth + Storage)
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Developer-Full_Stack-blue?style=flat-square](https://img.shields.io/badge/Developer-Full_Stack-blue?style=flat-square)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Specialization-AI\_%26_ML-purple?style=flat-square](https://img.shields.io/badge/Specialization-AI_%26_ML-purple?style=flat-square)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Deployment-Vercel-black?style=flat-square&logo=vercel](https://img.shields.io/badge/Deployment-Vercel-black?style=flat-square\&logo=vercel)"/>
+\</p>
 
-## Getting Started
+---
 
-### 1. Install dependencies
+## 🌐 Live Demo
 
-```bash
-npm install
-```
+### 🔗 [Visit My Portfolio – Joshwa Baskar](https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/)
 
-### 2. Set up Supabase
+Explore my professional profile, technical skills, projects, education, experience and achievements through my personal developer portfolio.
 
-1. Create a project at [supabase.com](https://supabase.com).
-2. In the Supabase SQL Editor, run `supabase/schema.sql` to create the
-   `projects`, `certificates`, `tech_stack`, and `comments` tables (plus
-   RLS policies and a storage bucket for comment images).
-3. Run `supabase/seed.sql` to populate the initial portfolio content
-   (projects, certificates, tech stack) pulled from Joshwa's resume.
-   Update the `live_url` / `github_url` placeholders with real links
-   once available.
-4. Under **Authentication > Users**, create an admin user (email +
-   password) — this is the account used to sign in at `/admin/login`.
+---
 
-### 3. Configure environment variables
+## 👨‍💻 About Me
 
-```bash
-cp .env.example .env.local
-```
+I'm **Joshwa Baskar**, a final-year B.E. Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
 
-Fill in `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-from your Supabase project's **Settings > API** page.
+I'm passionate about software development, full-stack engineering and building intelligent applications that solve real-world problems.
 
-### 4. Run the dev server
+- 🎓 Final-Year CSE (AI & ML) Student
+- 💻 Full Stack Development Enthusiast
+- 🤖 AI & Machine Learning Enthusiast
+- 🚀 Interested in building scalable software solutions
+- 🌱 Continuously learning emerging technologies
 
-```bash
-npm run dev
-```
+## ✨ Portfolio Features
 
-Open [http://localhost:3000](http://localhost:3000) to view the site.
+- Modern and professional developer introduction.
+- Technical skills and technology showcase.
+- Featured software and AI/ML projects.
+- Education and internship details.
+- Professional achievements and certifications.
+- Contact and social profile links.
+- Responsive portfolio experience.
 
-## Admin Panel
+## 🛠️ Technical Skills
 
-Visit `/admin/login` to manage projects, certificates, tech stack, and
-comments. Access is protected by Supabase Auth and Next.js middleware.
+**Languages:** Python, Java, C, JavaScript, TypeScript, SQL
 
-## Deploy
+**Frontend:** HTML5, CSS3, Bootstrap, React.js
 
-The easiest way to deploy is [Vercel](https://vercel.com/new). Add the
-two Supabase environment variables in your Vercel project settings
-before deploying.
+**Backend:** Spring Boot, FastAPI, Flask, REST APIs
+
+**Databases:** MySQL, MongoDB, SQLite
+
+**AI & ML:** TensorFlow, Scikit-learn, Pandas, NumPy, Generative AI
+
+**Tools:** Git, GitHub, Docker, VS Code, IntelliJ IDEA, Vercel
+
+## 🚀 Featured Projects
+
+### 1. HireSense AI – AI-Powered Resume Screening
+
+An intelligent recruitment platform that automates resume analysis, ATS scoring and candidate-job matching using AI.
+
+**Tech Stack:** React, FastAPI, Python, MongoDB, ChromaDB, Google Gemini API, JWT, Docker.
+
+### 2. Meridian PeopleFlow – Employee Management System
+
+A full-stack workforce management application featuring secure authentication, role-based access and employee administration.
+
+**Tech Stack:** React, Java, Spring Boot, MySQL, JWT, Swagger, Docker, Nginx.
+
+🔗 [**View Live Project**](https://meridian-peopleflow.ai.studio/)
+
+💻 [**View Source Code**](https://github.com/JoshwaBaskar/ems-meridian-hr)
+
+## 🎓 Education
+
+**B.E. Computer Science and Engineering (AI & ML)**
+VSB Engineering College, Karur
+CGPA: 7.5
+
+## 💼 Internship & Certifications
+
+- Web and Application Development – NSIC
+- Android Application Development – NSIC
+- Machine Learning – Plasmid
+- Prompt Engineering
+- Deep Learning
+- Arduino Robotics and Ultrasonic Radar Workshop
+
+## 🌍 Connect With Me
+
+\<p align="center">   \<a href="[https://github.com/JoshwaBaskar](https://github.com/JoshwaBaskar)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/](https://joshwa-portfolio-9bydc08lf-dravxx.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge\&logo=vercel\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a> \</p>
+
+## 🎯 Career Objective
+
+To contribute to innovative engineering teams by developing scalable applications, building intelligent solutions and continuously advancing my expertise in Full Stack Development, Artificial Intelligence and emerging technologies.
+
+---
+
+\<p align="center">
+&#x20; \<b>💡 Building Ideas Into Intelligent Solutions.\</b>
+&#x20; \<br/>
+&#x20; \<i>Learn • Build • Innovate • Grow\</i>
+&#x20; \<br/>\<br/>
+&#x20; ⭐ Thanks for visiting my portfolio repository!
+&#x20; \<br/>
+&#x20; \<b>© Joshwa Baskar\</b>
+\</p>
